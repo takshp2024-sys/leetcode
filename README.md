@@ -122,6 +122,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0330-patching-array](https://github.com/takshp2024-sys/leetcode/tree/master/0330-patching-array) |
 | [0332-reconstruct-itinerary](https://github.com/takshp2024-sys/leetcode/tree/master/0332-reconstruct-itinerary) |
+| [0334-increasing-triplet-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -695,6 +696,7 @@
 | [0321-create-maximum-number](https://github.com/takshp2024-sys/leetcode/tree/master/0321-create-maximum-number) |
 | [0324-wiggle-sort-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0330-patching-array](https://github.com/takshp2024-sys/leetcode/tree/master/0330-patching-array) |
+| [0334-increasing-triplet-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/takshp2024-sys/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/takshp2024-sys/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -1268,6 +1270,7 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0334-increasing-triplet-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 ## Sqrt Decomposition
 |  |
 | ------- |
