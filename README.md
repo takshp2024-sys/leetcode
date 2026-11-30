@@ -278,6 +278,7 @@
 | [0326-power-of-three](https://github.com/takshp2024-sys/leetcode/tree/master/0326-power-of-three) |
 | [0335-self-crossing](https://github.com/takshp2024-sys/leetcode/tree/master/0335-self-crossing) |
 | [0342-power-of-four](https://github.com/takshp2024-sys/leetcode/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/takshp2024-sys/leetcode/tree/master/0343-integer-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -648,6 +649,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0337-house-robber-iii](https://github.com/takshp2024-sys/leetcode/tree/master/0337-house-robber-iii) |
 | [0338-counting-bits](https://github.com/takshp2024-sys/leetcode/tree/master/0338-counting-bits) |
+| [0343-integer-break](https://github.com/takshp2024-sys/leetcode/tree/master/0343-integer-break) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/takshp2024-sys/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
