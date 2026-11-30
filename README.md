@@ -277,6 +277,7 @@
 | [0319-bulb-switcher](https://github.com/takshp2024-sys/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/takshp2024-sys/leetcode/tree/master/0326-power-of-three) |
 | [0335-self-crossing](https://github.com/takshp2024-sys/leetcode/tree/master/0335-self-crossing) |
+| [0342-power-of-four](https://github.com/takshp2024-sys/leetcode/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -307,6 +308,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/takshp2024-sys/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/takshp2024-sys/leetcode/tree/master/0273-integer-to-english-words) |
 | [0326-power-of-three](https://github.com/takshp2024-sys/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/takshp2024-sys/leetcode/tree/master/0342-power-of-four) |
 ## String
 |  |
 | ------- |
@@ -847,6 +849,7 @@
 | [0287-find-the-duplicate-number](https://github.com/takshp2024-sys/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/takshp2024-sys/leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0338-counting-bits](https://github.com/takshp2024-sys/leetcode/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/takshp2024-sys/leetcode/tree/master/0342-power-of-four) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/takshp2024-sys/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
