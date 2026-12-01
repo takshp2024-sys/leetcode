@@ -291,6 +291,7 @@
 | [0342-power-of-four](https://github.com/takshp2024-sys/leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/takshp2024-sys/leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
+| [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -511,6 +512,7 @@
 | [0332-reconstruct-itinerary](https://github.com/takshp2024-sys/leetcode/tree/master/0332-reconstruct-itinerary) |
 | [0337-house-robber-iii](https://github.com/takshp2024-sys/leetcode/tree/master/0337-house-robber-iii) |
 | [0341-flatten-nested-list-iterator](https://github.com/takshp2024-sys/leetcode/tree/master/0341-flatten-nested-list-iterator) |
+| [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/takshp2024-sys/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/takshp2024-sys/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -543,6 +545,7 @@
 | [0310-minimum-height-trees](https://github.com/takshp2024-sys/leetcode/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/takshp2024-sys/leetcode/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/takshp2024-sys/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
@@ -1164,11 +1167,13 @@
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/takshp2024-sys/leetcode/tree/master/0149-max-points-on-a-line) |
+| [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/takshp2024-sys/leetcode/tree/master/0149-max-points-on-a-line) |
+| [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 ## Bucket Sort
 |  |
@@ -1380,4 +1385,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
