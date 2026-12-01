@@ -289,6 +289,7 @@
 | [0335-self-crossing](https://github.com/takshp2024-sys/leetcode/tree/master/0335-self-crossing) |
 | [0342-power-of-four](https://github.com/takshp2024-sys/leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/takshp2024-sys/leetcode/tree/master/0343-integer-break) |
+| [0357-count-numbers-with-unique-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -675,6 +676,7 @@
 | [0338-counting-bits](https://github.com/takshp2024-sys/leetcode/tree/master/0338-counting-bits) |
 | [0343-integer-break](https://github.com/takshp2024-sys/leetcode/tree/master/0343-integer-break) |
 | [0354-russian-doll-envelopes](https://github.com/takshp2024-sys/leetcode/tree/master/0354-russian-doll-envelopes) |
+| [0357-count-numbers-with-unique-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/takshp2024-sys/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -797,6 +799,7 @@
 | [0282-expression-add-operators](https://github.com/takshp2024-sys/leetcode/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/takshp2024-sys/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0306-additive-number](https://github.com/takshp2024-sys/leetcode/tree/master/0306-additive-number) |
+| [0357-count-numbers-with-unique-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 ## Stack
 |  |
 | ------- |
