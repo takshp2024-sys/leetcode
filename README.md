@@ -201,6 +201,7 @@
 | [0347-top-k-frequent-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/takshp2024-sys/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/takshp2024-sys/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -437,6 +438,7 @@
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -542,6 +544,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/takshp2024-sys/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/takshp2024-sys/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/takshp2024-sys/leetcode/tree/master/0200-number-of-islands) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/takshp2024-sys/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/takshp2024-sys/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -1079,6 +1082,7 @@
 | [0220-contains-duplicate-iii](https://github.com/takshp2024-sys/leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/takshp2024-sys/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 ## DP on Trees
 |  |
@@ -1128,6 +1132,7 @@
 | [0304-range-sum-query-2d-immutable](https://github.com/takshp2024-sys/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/takshp2024-sys/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0341-flatten-nested-list-iterator](https://github.com/takshp2024-sys/leetcode/tree/master/0341-flatten-nested-list-iterator) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
@@ -1283,6 +1288,7 @@
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/takshp2024-sys/leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Interactive
 |  |
