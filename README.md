@@ -298,6 +298,7 @@
 | [0367-valid-perfect-square](https://github.com/takshp2024-sys/leetcode/tree/master/0367-valid-perfect-square) |
 | [0368-largest-divisible-subset](https://github.com/takshp2024-sys/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/takshp2024-sys/leetcode/tree/master/0371-sum-of-two-integers) |
+| [0372-super-pow](https://github.com/takshp2024-sys/leetcode/tree/master/0372-super-pow) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -480,6 +481,7 @@
 | [0324-wiggle-sort-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
 | [0347-top-k-frequent-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0372-super-pow](https://github.com/takshp2024-sys/leetcode/tree/master/0372-super-pow) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
@@ -1408,4 +1410,12 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/takshp2024-sys/leetcode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/takshp2024-sys/leetcode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
