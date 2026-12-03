@@ -544,6 +544,7 @@
 | [0341-flatten-nested-list-iterator](https://github.com/takshp2024-sys/leetcode/tree/master/0341-flatten-nested-list-iterator) |
 | [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0385-mini-parser](https://github.com/takshp2024-sys/leetcode/tree/master/0385-mini-parser) |
+| [0386-lexicographical-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/0386-lexicographical-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -808,6 +809,7 @@
 | [0211-design-add-and-search-words-data-structure](https://github.com/takshp2024-sys/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0212-word-search-ii) |
 | [0336-palindrome-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0336-palindrome-pairs) |
+| [0386-lexicographical-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/0386-lexicographical-numbers) |
 ## Counting
 |  |
 | ------- |
