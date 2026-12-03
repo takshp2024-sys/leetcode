@@ -423,6 +423,7 @@
 | [0383-ransom-note](https://github.com/takshp2024-sys/leetcode/tree/master/0383-ransom-note) |
 | [0385-mini-parser](https://github.com/takshp2024-sys/leetcode/tree/master/0385-mini-parser) |
 | [0387-first-unique-character-in-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0388-longest-absolute-file-path](https://github.com/takshp2024-sys/leetcode/tree/master/0388-longest-absolute-file-path) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -547,6 +548,7 @@
 | [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0385-mini-parser](https://github.com/takshp2024-sys/leetcode/tree/master/0385-mini-parser) |
 | [0386-lexicographical-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/0386-lexicographical-numbers) |
+| [0388-longest-absolute-file-path](https://github.com/takshp2024-sys/leetcode/tree/master/0388-longest-absolute-file-path) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -884,6 +886,7 @@
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0341-flatten-nested-list-iterator](https://github.com/takshp2024-sys/leetcode/tree/master/0341-flatten-nested-list-iterator) |
 | [0385-mini-parser](https://github.com/takshp2024-sys/leetcode/tree/master/0385-mini-parser) |
+| [0388-longest-absolute-file-path](https://github.com/takshp2024-sys/leetcode/tree/master/0388-longest-absolute-file-path) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
