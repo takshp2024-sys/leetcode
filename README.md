@@ -328,6 +328,7 @@
 | [0391-perfect-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0391-perfect-rectangle) |
 | [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
 | [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
+| [0400-nth-digit](https://github.com/takshp2024-sys/leetcode/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -500,6 +501,7 @@
 | [0367-valid-perfect-square](https://github.com/takshp2024-sys/leetcode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/takshp2024-sys/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0400-nth-digit](https://github.com/takshp2024-sys/leetcode/tree/master/0400-nth-digit) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
