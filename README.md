@@ -141,6 +141,7 @@
 | [0391-perfect-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/takshp2024-sys/leetcode/tree/master/0393-utf-8-validation) |
 | [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -441,6 +442,7 @@
 | [0392-is-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/takshp2024-sys/leetcode/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/takshp2024-sys/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -569,6 +571,7 @@
 | [0385-mini-parser](https://github.com/takshp2024-sys/leetcode/tree/master/0385-mini-parser) |
 | [0386-lexicographical-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/0386-lexicographical-numbers) |
 | [0388-longest-absolute-file-path](https://github.com/takshp2024-sys/leetcode/tree/master/0388-longest-absolute-file-path) |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -604,6 +607,7 @@
 | [0322-coin-change](https://github.com/takshp2024-sys/leetcode/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0365-water-and-jug-problem](https://github.com/takshp2024-sys/leetcode/tree/master/0365-water-and-jug-problem) |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -615,6 +619,7 @@
 | [0130-surrounded-regions](https://github.com/takshp2024-sys/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/takshp2024-sys/leetcode/tree/master/0200-number-of-islands) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/takshp2024-sys/leetcode/tree/master/2076-process-restricted-friend-requests) |
@@ -1210,6 +1215,7 @@
 | [0310-minimum-height-trees](https://github.com/takshp2024-sys/leetcode/tree/master/0310-minimum-height-trees) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0332-reconstruct-itinerary](https://github.com/takshp2024-sys/leetcode/tree/master/0332-reconstruct-itinerary) |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/takshp2024-sys/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Brute-Force Search
@@ -1516,4 +1522,16 @@
 | ------- |
 | [0382-linked-list-random-node](https://github.com/takshp2024-sys/leetcode/tree/master/0382-linked-list-random-node) |
 | [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
