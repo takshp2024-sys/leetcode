@@ -140,6 +140,7 @@
 | [0384-shuffle-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/takshp2024-sys/leetcode/tree/master/0393-utf-8-validation) |
+| [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -323,6 +324,7 @@
 | [0384-shuffle-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0384-shuffle-an-array) |
 | [0390-elimination-game](https://github.com/takshp2024-sys/leetcode/tree/master/0390-elimination-game) |
 | [0391-perfect-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0391-perfect-rectangle) |
+| [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -748,6 +750,7 @@
 | [0376-wiggle-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0377-combination-sum-iv](https://github.com/takshp2024-sys/leetcode/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0392-is-subsequence) |
+| [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/takshp2024-sys/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
