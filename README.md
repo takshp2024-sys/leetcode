@@ -893,6 +893,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/takshp2024-sys/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0306-additive-number](https://github.com/takshp2024-sys/leetcode/tree/master/0306-additive-number) |
 | [0357-count-numbers-with-unique-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
+| [0401-binary-watch](https://github.com/takshp2024-sys/leetcode/tree/master/0401-binary-watch) |
 ## Stack
 |  |
 | ------- |
@@ -989,6 +990,7 @@
 | [0389-find-the-difference](https://github.com/takshp2024-sys/leetcode/tree/master/0389-find-the-difference) |
 | [0393-utf-8-validation](https://github.com/takshp2024-sys/leetcode/tree/master/0393-utf-8-validation) |
 | [0397-integer-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0397-integer-replacement) |
+| [0401-binary-watch](https://github.com/takshp2024-sys/leetcode/tree/master/0401-binary-watch) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/takshp2024-sys/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
