@@ -224,6 +224,7 @@
 | [0389-find-the-difference](https://github.com/takshp2024-sys/leetcode/tree/master/0389-find-the-difference) |
 | [0391-perfect-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0391-perfect-rectangle) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/takshp2024-sys/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/takshp2024-sys/leetcode/tree/master/2747-count-zero-request-servers) |
@@ -325,6 +326,7 @@
 | [0390-elimination-game](https://github.com/takshp2024-sys/leetcode/tree/master/0390-elimination-game) |
 | [0391-perfect-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0391-perfect-rectangle) |
 | [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
+| [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -1508,8 +1510,10 @@
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/takshp2024-sys/leetcode/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0382-linked-list-random-node](https://github.com/takshp2024-sys/leetcode/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0384-shuffle-an-array) |
+| [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
 ## Reservoir Sampling
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/takshp2024-sys/leetcode/tree/master/0382-linked-list-random-node) |
+| [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
