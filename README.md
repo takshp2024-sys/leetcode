@@ -444,6 +444,7 @@
 | [0394-decode-string](https://github.com/takshp2024-sys/leetcode/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/takshp2024-sys/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
+| [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -833,6 +834,7 @@
 | [0334-increasing-triplet-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0376-wiggle-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0397-integer-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0397-integer-replacement) |
+| [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/takshp2024-sys/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/takshp2024-sys/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -923,6 +925,7 @@
 | [0385-mini-parser](https://github.com/takshp2024-sys/leetcode/tree/master/0385-mini-parser) |
 | [0388-longest-absolute-file-path](https://github.com/takshp2024-sys/leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/takshp2024-sys/leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
@@ -1092,6 +1095,7 @@
 | [0085-maximal-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/takshp2024-sys/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/takshp2024-sys/leetcode/tree/master/0321-create-maximum-number) |
+| [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Simulation
 |  |
