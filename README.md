@@ -335,6 +335,7 @@
 | [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
 | [0400-nth-digit](https://github.com/takshp2024-sys/leetcode/tree/master/0400-nth-digit) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/takshp2024-sys/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/takshp2024-sys/leetcode/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -453,6 +454,7 @@
 | [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/takshp2024-sys/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/takshp2024-sys/leetcode/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/takshp2024-sys/leetcode/tree/master/0412-fizz-buzz) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -1132,6 +1134,7 @@
 | [0068-text-justification](https://github.com/takshp2024-sys/leetcode/tree/master/0068-text-justification) |
 | [0258-add-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0258-add-digits) |
 | [0289-game-of-life](https://github.com/takshp2024-sys/leetcode/tree/master/0289-game-of-life) |
+| [0412-fizz-buzz](https://github.com/takshp2024-sys/leetcode/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/takshp2024-sys/leetcode/tree/master/3360-stone-removal-game) |
