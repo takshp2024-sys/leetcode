@@ -145,6 +145,7 @@
 | [0403-frog-jump](https://github.com/takshp2024-sys/leetcode/tree/master/0403-frog-jump) |
 | [0406-queue-reconstruction-by-height](https://github.com/takshp2024-sys/leetcode/tree/master/0406-queue-reconstruction-by-height) |
 | [0407-trapping-rain-water-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0407-trapping-rain-water-ii) |
+| [0410-split-array-largest-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -511,6 +512,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/takshp2024-sys/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0400-nth-digit](https://github.com/takshp2024-sys/leetcode/tree/master/0400-nth-digit) |
+| [0410-split-array-largest-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0410-split-array-largest-sum) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -775,6 +777,7 @@
 | [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
 | [0397-integer-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0397-integer-replacement) |
 | [0403-frog-jump](https://github.com/takshp2024-sys/leetcode/tree/master/0403-frog-jump) |
+| [0410-split-array-largest-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0410-split-array-largest-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/takshp2024-sys/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -850,6 +853,7 @@
 | [0397-integer-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0397-integer-replacement) |
 | [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/takshp2024-sys/leetcode/tree/master/0409-longest-palindrome) |
+| [0410-split-array-largest-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0410-split-array-largest-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/takshp2024-sys/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/takshp2024-sys/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -1366,6 +1370,7 @@
 | [0303-range-sum-query-immutable](https://github.com/takshp2024-sys/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/takshp2024-sys/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/takshp2024-sys/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+| [0410-split-array-largest-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0410-split-array-largest-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
