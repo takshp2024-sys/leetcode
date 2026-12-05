@@ -142,6 +142,7 @@
 | [0393-utf-8-validation](https://github.com/takshp2024-sys/leetcode/tree/master/0393-utf-8-validation) |
 | [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
 | [0399-evaluate-division](https://github.com/takshp2024-sys/leetcode/tree/master/0399-evaluate-division) |
+| [0403-frog-jump](https://github.com/takshp2024-sys/leetcode/tree/master/0403-frog-jump) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -763,6 +764,7 @@
 | [0392-is-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0392-is-subsequence) |
 | [0396-rotate-function](https://github.com/takshp2024-sys/leetcode/tree/master/0396-rotate-function) |
 | [0397-integer-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0397-integer-replacement) |
+| [0403-frog-jump](https://github.com/takshp2024-sys/leetcode/tree/master/0403-frog-jump) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/takshp2024-sys/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
