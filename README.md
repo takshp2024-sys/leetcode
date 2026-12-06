@@ -463,6 +463,7 @@
 | [0409-longest-palindrome](https://github.com/takshp2024-sys/leetcode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/takshp2024-sys/leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/takshp2024-sys/leetcode/tree/master/0415-add-strings) |
+| [0420-strong-password-checker](https://github.com/takshp2024-sys/leetcode/tree/master/0420-strong-password-checker) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -874,6 +875,7 @@
 | [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/takshp2024-sys/leetcode/tree/master/0409-longest-palindrome) |
 | [0410-split-array-largest-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0410-split-array-largest-sum) |
+| [0420-strong-password-checker](https://github.com/takshp2024-sys/leetcode/tree/master/0420-strong-password-checker) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/takshp2024-sys/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/takshp2024-sys/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -989,6 +991,7 @@
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/takshp2024-sys/leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0407-trapping-rain-water-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/takshp2024-sys/leetcode/tree/master/0420-strong-password-checker) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/takshp2024-sys/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/takshp2024-sys/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
