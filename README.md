@@ -280,6 +280,7 @@
 | [0328-odd-even-linked-list](https://github.com/takshp2024-sys/leetcode/tree/master/0328-odd-even-linked-list) |
 | [0355-design-twitter](https://github.com/takshp2024-sys/leetcode/tree/master/0355-design-twitter) |
 | [0382-linked-list-random-node](https://github.com/takshp2024-sys/leetcode/tree/master/0382-linked-list-random-node) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/takshp2024-sys/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -610,6 +611,7 @@
 | [0404-sum-of-left-leaves](https://github.com/takshp2024-sys/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/takshp2024-sys/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0419-battleships-in-a-board](https://github.com/takshp2024-sys/leetcode/tree/master/0419-battleships-in-a-board) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/takshp2024-sys/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -1334,6 +1336,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/takshp2024-sys/leetcode/tree/master/0146-lru-cache) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/takshp2024-sys/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Geometry
 |  |
 | ------- |
