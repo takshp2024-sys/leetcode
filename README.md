@@ -242,6 +242,7 @@
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/takshp2024-sys/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0432-all-oone-data-structure](https://github.com/takshp2024-sys/leetcode/tree/master/0432-all-oone-data-structure) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/takshp2024-sys/leetcode/tree/master/2747-count-zero-request-servers) |
@@ -281,6 +282,7 @@
 | [0355-design-twitter](https://github.com/takshp2024-sys/leetcode/tree/master/0355-design-twitter) |
 | [0382-linked-list-random-node](https://github.com/takshp2024-sys/leetcode/tree/master/0382-linked-list-random-node) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/takshp2024-sys/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0432-all-oone-data-structure](https://github.com/takshp2024-sys/leetcode/tree/master/0432-all-oone-data-structure) |
 ## Math
 |  |
 | ------- |
@@ -1330,6 +1332,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/takshp2024-sys/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/takshp2024-sys/leetcode/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0384-shuffle-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0384-shuffle-an-array) |
+| [0432-all-oone-data-structure](https://github.com/takshp2024-sys/leetcode/tree/master/0432-all-oone-data-structure) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
@@ -1337,6 +1340,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/takshp2024-sys/leetcode/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/takshp2024-sys/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0432-all-oone-data-structure](https://github.com/takshp2024-sys/leetcode/tree/master/0432-all-oone-data-structure) |
 ## Geometry
 |  |
 | ------- |
