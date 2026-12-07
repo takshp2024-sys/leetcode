@@ -926,6 +926,7 @@
 | [0336-palindrome-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0336-palindrome-pairs) |
 | [0386-lexicographical-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/0386-lexicographical-numbers) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0440-k-th-smallest-in-lexicographical-order](https://github.com/takshp2024-sys/leetcode/tree/master/0440-k-th-smallest-in-lexicographical-order) |
 ## Counting
 |  |
 | ------- |
