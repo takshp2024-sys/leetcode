@@ -289,6 +289,7 @@
 | [0382-linked-list-random-node](https://github.com/takshp2024-sys/leetcode/tree/master/0382-linked-list-random-node) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/takshp2024-sys/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0432-all-oone-data-structure](https://github.com/takshp2024-sys/leetcode/tree/master/0432-all-oone-data-structure) |
+| [0445-add-two-numbers-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0445-add-two-numbers-ii) |
 ## Math
 |  |
 | ------- |
@@ -359,6 +360,7 @@
 | [0415-add-strings](https://github.com/takshp2024-sys/leetcode/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/takshp2024-sys/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0441-arranging-coins](https://github.com/takshp2024-sys/leetcode/tree/master/0441-arranging-coins) |
+| [0445-add-two-numbers-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/takshp2024-sys/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
@@ -1010,6 +1012,7 @@
 | [0388-longest-absolute-file-path](https://github.com/takshp2024-sys/leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/takshp2024-sys/leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
+| [0445-add-two-numbers-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/takshp2024-sys/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
