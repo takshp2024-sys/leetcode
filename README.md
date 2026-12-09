@@ -513,6 +513,7 @@
 | [0449-serialize-and-deserialize-bst](https://github.com/takshp2024-sys/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0451-sort-characters-by-frequency](https://github.com/takshp2024-sys/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0459-repeated-substring-pattern) |
+| [0466-count-the-repetitions](https://github.com/takshp2024-sys/leetcode/tree/master/0466-count-the-repetitions) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -798,6 +799,7 @@
 | [0443-string-compression](https://github.com/takshp2024-sys/leetcode/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/takshp2024-sys/leetcode/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/takshp2024-sys/leetcode/tree/master/0457-circular-array-loop) |
+| [0466-count-the-repetitions](https://github.com/takshp2024-sys/leetcode/tree/master/0466-count-the-repetitions) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/takshp2024-sys/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -872,6 +874,7 @@
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0458-poor-pigs](https://github.com/takshp2024-sys/leetcode/tree/master/0458-poor-pigs) |
 | [0464-can-i-win](https://github.com/takshp2024-sys/leetcode/tree/master/0464-can-i-win) |
+| [0466-count-the-repetitions](https://github.com/takshp2024-sys/leetcode/tree/master/0466-count-the-repetitions) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
