@@ -170,6 +170,7 @@
 | [0472-concatenated-words](https://github.com/takshp2024-sys/leetcode/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/takshp2024-sys/leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/takshp2024-sys/leetcode/tree/master/0474-ones-and-zeroes) |
+| [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -592,6 +593,7 @@
 | [0436-find-right-interval](https://github.com/takshp2024-sys/leetcode/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/takshp2024-sys/leetcode/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0456-132-pattern) |
+| [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -811,6 +813,7 @@
 | [0455-assign-cookies](https://github.com/takshp2024-sys/leetcode/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/takshp2024-sys/leetcode/tree/master/0457-circular-array-loop) |
 | [0466-count-the-repetitions](https://github.com/takshp2024-sys/leetcode/tree/master/0466-count-the-repetitions) |
+| [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/takshp2024-sys/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -948,6 +951,7 @@
 | [0455-assign-cookies](https://github.com/takshp2024-sys/leetcode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/takshp2024-sys/leetcode/tree/master/0472-concatenated-words) |
+| [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
