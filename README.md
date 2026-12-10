@@ -1159,6 +1159,7 @@
 | [0461-hamming-distance](https://github.com/takshp2024-sys/leetcode/tree/master/0461-hamming-distance) |
 | [0464-can-i-win](https://github.com/takshp2024-sys/leetcode/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/takshp2024-sys/leetcode/tree/master/0473-matchsticks-to-square) |
+| [0476-number-complement](https://github.com/takshp2024-sys/leetcode/tree/master/0476-number-complement) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/takshp2024-sys/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
