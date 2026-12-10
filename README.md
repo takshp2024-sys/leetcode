@@ -394,6 +394,7 @@
 | [0464-can-i-win](https://github.com/takshp2024-sys/leetcode/tree/master/0464-can-i-win) |
 | [0470-implement-rand10-using-rand7](https://github.com/takshp2024-sys/leetcode/tree/master/0470-implement-rand10-using-rand7) |
 | [0477-total-hamming-distance](https://github.com/takshp2024-sys/leetcode/tree/master/0477-total-hamming-distance) |
+| [0478-generate-random-point-in-a-circle](https://github.com/takshp2024-sys/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -1477,6 +1478,7 @@
 | [0223-rectangle-area](https://github.com/takshp2024-sys/leetcode/tree/master/0223-rectangle-area) |
 | [0335-self-crossing](https://github.com/takshp2024-sys/leetcode/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0391-perfect-rectangle) |
+| [0478-generate-random-point-in-a-circle](https://github.com/takshp2024-sys/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -1740,6 +1742,7 @@
 | [0384-shuffle-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
 | [0470-implement-rand10-using-rand7](https://github.com/takshp2024-sys/leetcode/tree/master/0470-implement-rand10-using-rand7) |
+| [0478-generate-random-point-in-a-circle](https://github.com/takshp2024-sys/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1771,6 +1774,7 @@
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/takshp2024-sys/leetcode/tree/master/0470-implement-rand10-using-rand7) |
+| [0478-generate-random-point-in-a-circle](https://github.com/takshp2024-sys/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 ## Probability and Statistics
 |  |
 | ------- |
