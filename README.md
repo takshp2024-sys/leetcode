@@ -398,6 +398,7 @@
 | [0477-total-hamming-distance](https://github.com/takshp2024-sys/leetcode/tree/master/0477-total-hamming-distance) |
 | [0478-generate-random-point-in-a-circle](https://github.com/takshp2024-sys/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 | [0479-largest-palindrome-product](https://github.com/takshp2024-sys/leetcode/tree/master/0479-largest-palindrome-product) |
+| [0483-smallest-good-base](https://github.com/takshp2024-sys/leetcode/tree/master/0483-smallest-good-base) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -604,6 +605,7 @@
 | [0441-arranging-coins](https://github.com/takshp2024-sys/leetcode/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
+| [0483-smallest-good-base](https://github.com/takshp2024-sys/leetcode/tree/master/0483-smallest-good-base) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
