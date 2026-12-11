@@ -532,6 +532,7 @@
 | [0472-concatenated-words](https://github.com/takshp2024-sys/leetcode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/takshp2024-sys/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0481-magical-string](https://github.com/takshp2024-sys/leetcode/tree/master/0481-magical-string) |
+| [0482-license-key-formatting](https://github.com/takshp2024-sys/leetcode/tree/master/0482-license-key-formatting) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
