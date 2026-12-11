@@ -172,6 +172,7 @@
 | [0474-ones-and-zeroes](https://github.com/takshp2024-sys/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/takshp2024-sys/leetcode/tree/master/0477-total-hamming-distance) |
+| [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -272,6 +273,7 @@
 | [0454-4sum-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/takshp2024-sys/leetcode/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/takshp2024-sys/leetcode/tree/master/0460-lfu-cache) |
+| [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -556,6 +558,7 @@
 | [0413-arithmetic-slices](https://github.com/takshp2024-sys/leetcode/tree/master/0413-arithmetic-slices) |
 | [0424-longest-repeating-character-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 | [2747-count-zero-request-servers](https://github.com/takshp2024-sys/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/takshp2024-sys/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1114,6 +1117,7 @@
 | [0407-trapping-rain-water-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/takshp2024-sys/leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/takshp2024-sys/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/takshp2024-sys/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/takshp2024-sys/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -1698,6 +1702,7 @@
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/takshp2024-sys/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
+| [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 ## Eulerian Circuit
 |  |
 | ------- |
