@@ -540,6 +540,7 @@
 | [0474-ones-and-zeroes](https://github.com/takshp2024-sys/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0481-magical-string](https://github.com/takshp2024-sys/leetcode/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/takshp2024-sys/leetcode/tree/master/0482-license-key-formatting) |
+| [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/takshp2024-sys/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -737,6 +738,7 @@
 | [0433-minimum-genetic-mutation](https://github.com/takshp2024-sys/leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0449-serialize-and-deserialize-bst](https://github.com/takshp2024-sys/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/takshp2024-sys/leetcode/tree/master/0463-island-perimeter) |
+| [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -914,6 +916,7 @@
 | [0473-matchsticks-to-square](https://github.com/takshp2024-sys/leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/takshp2024-sys/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/takshp2024-sys/leetcode/tree/master/0486-predict-the-winner) |
+| [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -1105,6 +1108,7 @@
 | [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0456-132-pattern) |
+| [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/takshp2024-sys/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -1344,6 +1348,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0397-integer-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/0397-integer-replacement) |
 | [0464-can-i-win](https://github.com/takshp2024-sys/leetcode/tree/master/0464-can-i-win) |
+| [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 ## Bubble Sort
 |  |
 | ------- |
