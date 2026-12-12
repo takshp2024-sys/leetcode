@@ -175,6 +175,7 @@
 | [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 | [0485-max-consecutive-ones](https://github.com/takshp2024-sys/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/takshp2024-sys/leetcode/tree/master/0486-predict-the-winner) |
+| [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -277,6 +278,7 @@
 | [0457-circular-array-loop](https://github.com/takshp2024-sys/leetcode/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/takshp2024-sys/leetcode/tree/master/0460-lfu-cache) |
 | [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
+| [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -1076,6 +1078,7 @@
 | [0357-count-numbers-with-unique-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0401-binary-watch](https://github.com/takshp2024-sys/leetcode/tree/master/0401-binary-watch) |
 | [0473-matchsticks-to-square](https://github.com/takshp2024-sys/leetcode/tree/master/0473-matchsticks-to-square) |
+| [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
 ## Stack
 |  |
 | ------- |
@@ -1189,6 +1192,7 @@
 | [0473-matchsticks-to-square](https://github.com/takshp2024-sys/leetcode/tree/master/0473-matchsticks-to-square) |
 | [0476-number-complement](https://github.com/takshp2024-sys/leetcode/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/takshp2024-sys/leetcode/tree/master/0477-total-hamming-distance) |
+| [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/takshp2024-sys/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
