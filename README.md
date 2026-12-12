@@ -176,6 +176,7 @@
 | [0485-max-consecutive-ones](https://github.com/takshp2024-sys/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/takshp2024-sys/leetcode/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -616,6 +617,7 @@
 | [0456-132-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [0483-smallest-good-base](https://github.com/takshp2024-sys/leetcode/tree/master/0483-smallest-good-base) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -644,6 +646,7 @@
 | [0372-super-pow](https://github.com/takshp2024-sys/leetcode/tree/master/0372-super-pow) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/takshp2024-sys/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0427-construct-quad-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0427-construct-quad-tree) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
@@ -1151,6 +1154,7 @@
 | [0148-sort-list](https://github.com/takshp2024-sys/leetcode/tree/master/0148-sort-list) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/takshp2024-sys/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -1253,6 +1257,7 @@
 | [0315-count-of-smaller-numbers-after-self](https://github.com/takshp2024-sys/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
 | [0406-queue-reconstruction-by-height](https://github.com/takshp2024-sys/leetcode/tree/master/0406-queue-reconstruction-by-height) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Segment Tree
 |  |
@@ -1262,6 +1267,7 @@
 | [0315-count-of-smaller-numbers-after-self](https://github.com/takshp2024-sys/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
 | [0406-queue-reconstruction-by-height](https://github.com/takshp2024-sys/leetcode/tree/master/0406-queue-reconstruction-by-height) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## String Matching
@@ -1431,6 +1437,7 @@
 | [0352-data-stream-as-disjoint-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/takshp2024-sys/leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0456-132-pattern) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 ## DP on Trees
 |  |
@@ -1729,6 +1736,7 @@
 | [0315-count-of-smaller-numbers-after-self](https://github.com/takshp2024-sys/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0327-count-of-range-sum) |
 | [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
+| [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 ## Eulerian Circuit
 |  |
 | ------- |
