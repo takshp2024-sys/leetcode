@@ -405,6 +405,7 @@
 | [0479-largest-palindrome-product](https://github.com/takshp2024-sys/leetcode/tree/master/0479-largest-palindrome-product) |
 | [0483-smallest-good-base](https://github.com/takshp2024-sys/leetcode/tree/master/0483-smallest-good-base) |
 | [0486-predict-the-winner](https://github.com/takshp2024-sys/leetcode/tree/master/0486-predict-the-winner) |
+| [0492-construct-the-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0492-construct-the-rectangle) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
