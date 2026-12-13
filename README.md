@@ -179,6 +179,7 @@
 | [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0494-target-sum) |
 | [0495-teemo-attacking](https://github.com/takshp2024-sys/leetcode/tree/master/0495-teemo-attacking) |
+| [0496-next-greater-element-i](https://github.com/takshp2024-sys/leetcode/tree/master/0496-next-greater-element-i) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -282,6 +283,7 @@
 | [0460-lfu-cache](https://github.com/takshp2024-sys/leetcode/tree/master/0460-lfu-cache) |
 | [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 | [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0496-next-greater-element-i](https://github.com/takshp2024-sys/leetcode/tree/master/0496-next-greater-element-i) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -1121,6 +1123,7 @@
 | [0445-add-two-numbers-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0456-132-pattern) |
 | [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
+| [0496-next-greater-element-i](https://github.com/takshp2024-sys/leetcode/tree/master/0496-next-greater-element-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/takshp2024-sys/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -1320,6 +1323,7 @@
 | [0321-create-maximum-number](https://github.com/takshp2024-sys/leetcode/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/takshp2024-sys/leetcode/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/takshp2024-sys/leetcode/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/takshp2024-sys/leetcode/tree/master/0496-next-greater-element-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/takshp2024-sys/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Simulation
 |  |
