@@ -183,6 +183,7 @@
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0498-diagonal-traverse](https://github.com/takshp2024-sys/leetcode/tree/master/0498-diagonal-traverse) |
 | [0500-keyboard-row](https://github.com/takshp2024-sys/leetcode/tree/master/0500-keyboard-row) |
+| [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -997,6 +998,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/takshp2024-sys/leetcode/tree/master/0472-concatenated-words) |
 | [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
+| [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -1029,6 +1031,7 @@
 | [0435-non-overlapping-intervals](https://github.com/takshp2024-sys/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/takshp2024-sys/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/takshp2024-sys/leetcode/tree/master/0455-assign-cookies) |
+| [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -1160,6 +1163,7 @@
 | [0420-strong-password-checker](https://github.com/takshp2024-sys/leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/takshp2024-sys/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
+| [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/takshp2024-sys/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/takshp2024-sys/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
