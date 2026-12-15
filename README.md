@@ -185,6 +185,7 @@
 | [0500-keyboard-row](https://github.com/takshp2024-sys/leetcode/tree/master/0500-keyboard-row) |
 | [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0503-next-greater-element-ii) |
+| [0506-relative-ranks](https://github.com/takshp2024-sys/leetcode/tree/master/0506-relative-ranks) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -1009,6 +1010,7 @@
 | [0472-concatenated-words](https://github.com/takshp2024-sys/leetcode/tree/master/0472-concatenated-words) |
 | [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
+| [0506-relative-ranks](https://github.com/takshp2024-sys/leetcode/tree/master/0506-relative-ranks) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -1175,6 +1177,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/takshp2024-sys/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0480-sliding-window-median](https://github.com/takshp2024-sys/leetcode/tree/master/0480-sliding-window-median) |
 | [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
+| [0506-relative-ranks](https://github.com/takshp2024-sys/leetcode/tree/master/0506-relative-ranks) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/takshp2024-sys/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/takshp2024-sys/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
