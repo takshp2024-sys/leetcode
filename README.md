@@ -566,6 +566,7 @@
 | [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [0500-keyboard-row](https://github.com/takshp2024-sys/leetcode/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/takshp2024-sys/leetcode/tree/master/0504-base-7) |
+| [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/takshp2024-sys/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -726,6 +727,7 @@
 | [0501-find-mode-in-binary-search-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0508-most-frequent-subtree-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0508-most-frequent-subtree-sum) |
 | [0513-find-bottom-left-tree-value](https://github.com/takshp2024-sys/leetcode/tree/master/0513-find-bottom-left-tree-value) |
+| [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -773,6 +775,7 @@
 | [0463-island-perimeter](https://github.com/takshp2024-sys/leetcode/tree/master/0463-island-perimeter) |
 | [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [0513-find-bottom-left-tree-value](https://github.com/takshp2024-sys/leetcode/tree/master/0513-find-bottom-left-tree-value) |
+| [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -957,6 +960,7 @@
 | [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [0494-target-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/takshp2024-sys/leetcode/tree/master/0509-fibonacci-number) |
+| [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/takshp2024-sys/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
