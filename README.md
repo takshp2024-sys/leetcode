@@ -420,6 +420,7 @@
 | [0486-predict-the-winner](https://github.com/takshp2024-sys/leetcode/tree/master/0486-predict-the-winner) |
 | [0492-construct-the-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0492-construct-the-rectangle) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+| [0504-base-7](https://github.com/takshp2024-sys/leetcode/tree/master/0504-base-7) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -559,6 +560,7 @@
 | [0482-license-key-formatting](https://github.com/takshp2024-sys/leetcode/tree/master/0482-license-key-formatting) |
 | [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [0500-keyboard-row](https://github.com/takshp2024-sys/leetcode/tree/master/0500-keyboard-row) |
+| [0504-base-7](https://github.com/takshp2024-sys/leetcode/tree/master/0504-base-7) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/takshp2024-sys/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
