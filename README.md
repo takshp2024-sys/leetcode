@@ -422,6 +422,7 @@
 | [0492-construct-the-rectangle](https://github.com/takshp2024-sys/leetcode/tree/master/0492-construct-the-rectangle) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0504-base-7](https://github.com/takshp2024-sys/leetcode/tree/master/0504-base-7) |
+| [0507-perfect-number](https://github.com/takshp2024-sys/leetcode/tree/master/0507-perfect-number) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
