@@ -568,6 +568,7 @@
 | [0500-keyboard-row](https://github.com/takshp2024-sys/leetcode/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/takshp2024-sys/leetcode/tree/master/0504-base-7) |
 | [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
+| [0516-longest-palindromic-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/takshp2024-sys/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -964,6 +965,7 @@
 | [0494-target-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/takshp2024-sys/leetcode/tree/master/0509-fibonacci-number) |
 | [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
+| [0516-longest-palindromic-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/takshp2024-sys/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
