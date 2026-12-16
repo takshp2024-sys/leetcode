@@ -186,6 +186,7 @@
 | [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/takshp2024-sys/leetcode/tree/master/0506-relative-ranks) |
+| [0517-super-washing-machines](https://github.com/takshp2024-sys/leetcode/tree/master/0517-super-washing-machines) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -1062,6 +1063,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/takshp2024-sys/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/takshp2024-sys/leetcode/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
+| [0517-super-washing-machines](https://github.com/takshp2024-sys/leetcode/tree/master/0517-super-washing-machines) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/takshp2024-sys/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
