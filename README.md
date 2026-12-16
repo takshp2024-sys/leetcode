@@ -187,6 +187,7 @@
 | [0503-next-greater-element-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/takshp2024-sys/leetcode/tree/master/0506-relative-ranks) |
 | [0517-super-washing-machines](https://github.com/takshp2024-sys/leetcode/tree/master/0517-super-washing-machines) |
+| [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -967,6 +968,7 @@
 | [0509-fibonacci-number](https://github.com/takshp2024-sys/leetcode/tree/master/0509-fibonacci-number) |
 | [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [0516-longest-palindromic-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0516-longest-palindromic-subsequence) |
+| [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/takshp2024-sys/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -1759,11 +1761,13 @@
 | [0416-partition-equal-subset-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/takshp2024-sys/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/takshp2024-sys/leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/takshp2024-sys/leetcode/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
 ## Suffix Array
 |  |
 | ------- |
