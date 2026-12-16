@@ -297,6 +297,7 @@
 | [0496-next-greater-element-i](https://github.com/takshp2024-sys/leetcode/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/takshp2024-sys/leetcode/tree/master/0500-keyboard-row) |
 | [0508-most-frequent-subtree-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0508-most-frequent-subtree-sum) |
+| [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -428,6 +429,7 @@
 | [0504-base-7](https://github.com/takshp2024-sys/leetcode/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/takshp2024-sys/leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/takshp2024-sys/leetcode/tree/master/0509-fibonacci-number) |
+| [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -1865,12 +1867,14 @@
 | [0470-implement-rand10-using-rand7](https://github.com/takshp2024-sys/leetcode/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/takshp2024-sys/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+| [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
 ## Reservoir Sampling
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/takshp2024-sys/leetcode/tree/master/0382-linked-list-random-node) |
 | [0398-random-pick-index](https://github.com/takshp2024-sys/leetcode/tree/master/0398-random-pick-index) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+| [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
 ## Shortest Path
 |  |
 | ------- |
