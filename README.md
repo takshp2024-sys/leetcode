@@ -188,6 +188,7 @@
 | [0506-relative-ranks](https://github.com/takshp2024-sys/leetcode/tree/master/0506-relative-ranks) |
 | [0517-super-washing-machines](https://github.com/takshp2024-sys/leetcode/tree/master/0517-super-washing-machines) |
 | [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -299,6 +300,7 @@
 | [0500-keyboard-row](https://github.com/takshp2024-sys/leetcode/tree/master/0500-keyboard-row) |
 | [0508-most-frequent-subtree-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0508-most-frequent-subtree-sum) |
 | [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -576,6 +578,7 @@
 | [0516-longest-palindromic-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/takshp2024-sys/leetcode/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/takshp2024-sys/leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/takshp2024-sys/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -887,6 +890,7 @@
 | [0466-count-the-repetitions](https://github.com/takshp2024-sys/leetcode/tree/master/0466-count-the-repetitions) |
 | [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [0481-magical-string](https://github.com/takshp2024-sys/leetcode/tree/master/0481-magical-string) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/takshp2024-sys/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -1037,6 +1041,7 @@
 | [0475-heaters](https://github.com/takshp2024-sys/leetcode/tree/master/0475-heaters) |
 | [0502-ipo](https://github.com/takshp2024-sys/leetcode/tree/master/0502-ipo) |
 | [0506-relative-ranks](https://github.com/takshp2024-sys/leetcode/tree/master/0506-relative-ranks) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/takshp2024-sys/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
