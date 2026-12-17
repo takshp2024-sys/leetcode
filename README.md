@@ -193,6 +193,7 @@
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/takshp2024-sys/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0525-contiguous-array](https://github.com/takshp2024-sys/leetcode/tree/master/0525-contiguous-array) |
 | [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
+| [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -440,6 +441,7 @@
 | [0509-fibonacci-number](https://github.com/takshp2024-sys/leetcode/tree/master/0509-fibonacci-number) |
 | [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0523-continuous-subarray-sum) |
+| [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -662,6 +664,7 @@
 | [0483-smallest-good-base](https://github.com/takshp2024-sys/leetcode/tree/master/0483-smallest-good-base) |
 | [0493-reverse-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0493-reverse-pairs) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+| [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -1691,6 +1694,7 @@
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0523-continuous-subarray-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/takshp2024-sys/leetcode/tree/master/0525-contiguous-array) |
+| [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/takshp2024-sys/leetcode/tree/master/2256-minimum-average-difference) |
@@ -1893,6 +1897,7 @@
 | [0478-generate-random-point-in-a-circle](https://github.com/takshp2024-sys/leetcode/tree/master/0478-generate-random-point-in-a-circle) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/takshp2024-sys/leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
+| [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
 ## Reservoir Sampling
 |  |
 | ------- |
