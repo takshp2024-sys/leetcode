@@ -194,6 +194,7 @@
 | [0525-contiguous-array](https://github.com/takshp2024-sys/leetcode/tree/master/0525-contiguous-array) |
 | [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
+| [0529-minesweeper](https://github.com/takshp2024-sys/leetcode/tree/master/0529-minesweeper) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -752,6 +753,7 @@
 | [0513-find-bottom-left-tree-value](https://github.com/takshp2024-sys/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/takshp2024-sys/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0529-minesweeper](https://github.com/takshp2024-sys/leetcode/tree/master/0529-minesweeper) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -801,6 +803,7 @@
 | [0513-find-bottom-left-tree-value](https://github.com/takshp2024-sys/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/takshp2024-sys/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0529-minesweeper](https://github.com/takshp2024-sys/leetcode/tree/master/0529-minesweeper) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -849,6 +852,7 @@
 | [0427-construct-quad-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0427-construct-quad-tree) |
 | [0463-island-perimeter](https://github.com/takshp2024-sys/leetcode/tree/master/0463-island-perimeter) |
 | [0498-diagonal-traverse](https://github.com/takshp2024-sys/leetcode/tree/master/0498-diagonal-traverse) |
+| [0529-minesweeper](https://github.com/takshp2024-sys/leetcode/tree/master/0529-minesweeper) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/takshp2024-sys/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/takshp2024-sys/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
