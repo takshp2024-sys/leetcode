@@ -192,6 +192,7 @@
 | [0523-continuous-subarray-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/takshp2024-sys/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0525-contiguous-array](https://github.com/takshp2024-sys/leetcode/tree/master/0525-contiguous-array) |
+| [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -986,6 +987,7 @@
 | [0514-freedom-trail](https://github.com/takshp2024-sys/leetcode/tree/master/0514-freedom-trail) |
 | [0516-longest-palindromic-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
+| [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/takshp2024-sys/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -1155,6 +1157,7 @@
 | [0473-matchsticks-to-square](https://github.com/takshp2024-sys/leetcode/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0494-target-sum) |
+| [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
 ## Stack
 |  |
 | ------- |
@@ -1274,6 +1277,7 @@
 | [0476-number-complement](https://github.com/takshp2024-sys/leetcode/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/takshp2024-sys/leetcode/tree/master/0477-total-hamming-distance) |
 | [0491-non-decreasing-subsequences](https://github.com/takshp2024-sys/leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/takshp2024-sys/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
@@ -1919,6 +1923,7 @@
 | ------- |
 | [0464-can-i-win](https://github.com/takshp2024-sys/leetcode/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/takshp2024-sys/leetcode/tree/master/0473-matchsticks-to-square) |
+| [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
 ## Rejection Sampling
 |  |
 | ------- |
