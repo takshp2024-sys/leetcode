@@ -447,6 +447,7 @@
 | [0519-random-flip-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
+| [0537-complex-number-multiplication](https://github.com/takshp2024-sys/leetcode/tree/master/0537-complex-number-multiplication) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -595,6 +596,7 @@
 | [0522-longest-uncommon-subsequence-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/takshp2024-sys/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0535-encode-and-decode-tinyurl](https://github.com/takshp2024-sys/leetcode/tree/master/0535-encode-and-decode-tinyurl) |
+| [0537-complex-number-multiplication](https://github.com/takshp2024-sys/leetcode/tree/master/0537-complex-number-multiplication) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/takshp2024-sys/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -1435,6 +1437,7 @@
 | [0415-add-strings](https://github.com/takshp2024-sys/leetcode/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/takshp2024-sys/leetcode/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/takshp2024-sys/leetcode/tree/master/0498-diagonal-traverse) |
+| [0537-complex-number-multiplication](https://github.com/takshp2024-sys/leetcode/tree/master/0537-complex-number-multiplication) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/takshp2024-sys/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/takshp2024-sys/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/2295-replace-elements-in-an-array) |
