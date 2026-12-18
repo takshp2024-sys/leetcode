@@ -312,6 +312,7 @@
 | [0523-continuous-subarray-sum](https://github.com/takshp2024-sys/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/takshp2024-sys/leetcode/tree/master/0525-contiguous-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0535-encode-and-decode-tinyurl](https://github.com/takshp2024-sys/leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -593,6 +594,7 @@
 | [0521-longest-uncommon-subsequence-i](https://github.com/takshp2024-sys/leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/takshp2024-sys/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
+| [0535-encode-and-decode-tinyurl](https://github.com/takshp2024-sys/leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/takshp2024-sys/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -1615,6 +1617,7 @@
 | [0432-all-oone-data-structure](https://github.com/takshp2024-sys/leetcode/tree/master/0432-all-oone-data-structure) |
 | [0449-serialize-and-deserialize-bst](https://github.com/takshp2024-sys/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0460-lfu-cache](https://github.com/takshp2024-sys/leetcode/tree/master/0460-lfu-cache) |
+| [0535-encode-and-decode-tinyurl](https://github.com/takshp2024-sys/leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/takshp2024-sys/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
@@ -1728,6 +1731,7 @@
 | [0187-repeated-dna-sequences](https://github.com/takshp2024-sys/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/takshp2024-sys/leetcode/tree/master/0214-shortest-palindrome) |
 | [0336-palindrome-pairs](https://github.com/takshp2024-sys/leetcode/tree/master/0336-palindrome-pairs) |
+| [0535-encode-and-decode-tinyurl](https://github.com/takshp2024-sys/leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [3934-smallest-unique-subarray](https://github.com/takshp2024-sys/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Enumeration
 |  |
