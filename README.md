@@ -198,6 +198,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0539-minimum-time-difference](https://github.com/takshp2024-sys/leetcode/tree/master/0539-minimum-time-difference) |
 | [0540-single-element-in-a-sorted-array](https://github.com/takshp2024-sys/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -827,6 +828,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/takshp2024-sys/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0529-minesweeper](https://github.com/takshp2024-sys/leetcode/tree/master/0529-minesweeper) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/takshp2024-sys/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -876,6 +878,7 @@
 | [0463-island-perimeter](https://github.com/takshp2024-sys/leetcode/tree/master/0463-island-perimeter) |
 | [0498-diagonal-traverse](https://github.com/takshp2024-sys/leetcode/tree/master/0498-diagonal-traverse) |
 | [0529-minesweeper](https://github.com/takshp2024-sys/leetcode/tree/master/0529-minesweeper) |
+| [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/takshp2024-sys/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/takshp2024-sys/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -1021,6 +1024,7 @@
 | [0516-longest-palindromic-subsequence](https://github.com/takshp2024-sys/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
+| [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/takshp2024-sys/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
