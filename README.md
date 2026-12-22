@@ -199,6 +199,7 @@
 | [0539-minimum-time-difference](https://github.com/takshp2024-sys/leetcode/tree/master/0539-minimum-time-difference) |
 | [0540-single-element-in-a-sorted-array](https://github.com/takshp2024-sys/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
+| [0546-remove-boxes](https://github.com/takshp2024-sys/leetcode/tree/master/0546-remove-boxes) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -1026,6 +1027,7 @@
 | [0518-coin-change-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/takshp2024-sys/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
+| [0546-remove-boxes](https://github.com/takshp2024-sys/leetcode/tree/master/0546-remove-boxes) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/takshp2024-sys/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -1500,6 +1502,7 @@
 | [0464-can-i-win](https://github.com/takshp2024-sys/leetcode/tree/master/0464-can-i-win) |
 | [0488-zuma-game](https://github.com/takshp2024-sys/leetcode/tree/master/0488-zuma-game) |
 | [0509-fibonacci-number](https://github.com/takshp2024-sys/leetcode/tree/master/0509-fibonacci-number) |
+| [0546-remove-boxes](https://github.com/takshp2024-sys/leetcode/tree/master/0546-remove-boxes) |
 ## Bubble Sort
 |  |
 | ------- |
