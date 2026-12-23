@@ -200,6 +200,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/takshp2024-sys/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/takshp2024-sys/leetcode/tree/master/0546-remove-boxes) |
+| [0553-optimal-division](https://github.com/takshp2024-sys/leetcode/tree/master/0553-optimal-division) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -457,6 +458,7 @@
 | [0528-random-pick-with-weight](https://github.com/takshp2024-sys/leetcode/tree/master/0528-random-pick-with-weight) |
 | [0537-complex-number-multiplication](https://github.com/takshp2024-sys/leetcode/tree/master/0537-complex-number-multiplication) |
 | [0539-minimum-time-difference](https://github.com/takshp2024-sys/leetcode/tree/master/0539-minimum-time-difference) |
+| [0553-optimal-division](https://github.com/takshp2024-sys/leetcode/tree/master/0553-optimal-division) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -1035,6 +1037,7 @@
 | [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/takshp2024-sys/leetcode/tree/master/0546-remove-boxes) |
 | [0552-student-attendance-record-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0552-student-attendance-record-ii) |
+| [0553-optimal-division](https://github.com/takshp2024-sys/leetcode/tree/master/0553-optimal-division) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/takshp2024-sys/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/takshp2024-sys/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
