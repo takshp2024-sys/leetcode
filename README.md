@@ -461,6 +461,7 @@
 | [0537-complex-number-multiplication](https://github.com/takshp2024-sys/leetcode/tree/master/0537-complex-number-multiplication) |
 | [0539-minimum-time-difference](https://github.com/takshp2024-sys/leetcode/tree/master/0539-minimum-time-difference) |
 | [0553-optimal-division](https://github.com/takshp2024-sys/leetcode/tree/master/0553-optimal-division) |
+| [0556-next-greater-element-iii](https://github.com/takshp2024-sys/leetcode/tree/master/0556-next-greater-element-iii) |
 | [1201-ugly-number-iii](https://github.com/takshp2024-sys/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/takshp2024-sys/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/takshp2024-sys/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -613,6 +614,7 @@
 | [0539-minimum-time-difference](https://github.com/takshp2024-sys/leetcode/tree/master/0539-minimum-time-difference) |
 | [0541-reverse-string-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0541-reverse-string-ii) |
 | [0551-student-attendance-record-i](https://github.com/takshp2024-sys/leetcode/tree/master/0551-student-attendance-record-i) |
+| [0556-next-greater-element-iii](https://github.com/takshp2024-sys/leetcode/tree/master/0556-next-greater-element-iii) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/takshp2024-sys/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/takshp2024-sys/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -947,6 +949,7 @@
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/takshp2024-sys/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/takshp2024-sys/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0541-reverse-string-ii](https://github.com/takshp2024-sys/leetcode/tree/master/0541-reverse-string-ii) |
+| [0556-next-greater-element-iii](https://github.com/takshp2024-sys/leetcode/tree/master/0556-next-greater-element-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/takshp2024-sys/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/takshp2024-sys/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/takshp2024-sys/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
