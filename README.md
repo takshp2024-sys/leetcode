@@ -791,6 +791,7 @@
 | [0538-convert-bst-to-greater-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/takshp2024-sys/leetcode/tree/master/0547-number-of-provinces) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -844,6 +845,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/takshp2024-sys/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0542-01-matrix](https://github.com/takshp2024-sys/leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/takshp2024-sys/leetcode/tree/master/0547-number-of-provinces) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/takshp2024-sys/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/takshp2024-sys/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/takshp2024-sys/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -1402,6 +1404,7 @@
 | [0538-convert-bst-to-greater-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0558-logical-or-of-two-binary-grids-represented-as-quad-trees](https://github.com/takshp2024-sys/leetcode/tree/master/0558-logical-or-of-two-binary-grids-represented-as-quad-trees) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/takshp2024-sys/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/takshp2024-sys/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/takshp2024-sys/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
